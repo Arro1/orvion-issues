@@ -1,0 +1,23 @@
+name: Bug report
+description: Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: If you know how to make it happen again, add that too.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Orvion version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Log, crash report or screenshot (optional)
+      description: Drag files in here. The log is logs/latest.log.
